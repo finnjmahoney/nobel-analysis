@@ -1,0 +1,107 @@
+id,firstname,surname,born,died,bornCountry,bornCity,gender,year,category,share,motivation
+1,Wilhelm Conrad,Röntgen,1845-03-27,1923-02-10,Prussia (now Germany),Lennep (now Remscheid),male,1901,physics,1,in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him
+2,Hendrik Antoon,Lorentz,1853-07-18,1928-02-04,Netherlands,Arnhem,male,1902,physics,2,in recognition of the extraordinary service they rendered by their researches into the influence of magnetism upon radiation phenomena
+3,Pieter,Zeeman,1865-05-25,1943-10-09,Netherlands,Zonnemaire,male,1902,physics,2,in recognition of the extraordinary service they rendered by their researches into the influence of magnetism upon radiation phenomena
+4,Antoine Henri,Becquerel,1852-12-15,1908-08-25,France,Paris,male,1903,physics,2,in recognition of the extraordinary services he has rendered by his discovery of spontaneous radioactivity
+5,Pierre,Curie,1859-05-15,1906-04-19,France,Paris,male,1903,physics,4,in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena discovered by Professor Henri Becquerel
+6,Marie,Curie,1867-11-07,1934-07-04,Russian Empire (now Poland),Warsaw,female,1903,physics,4,in recognition of the extraordinary services they have rendered by their joint researches on the radiation phenomena
+7,John William Strutt,Rayleigh,1842-11-12,1919-06-30,United Kingdom,Langford Grove,male,1904,physics,1,for his investigations of the densities of the most important gases and for his discovery of argon in connection with these studies
+8,Philipp,Lenard,1862-06-07,1947-05-20,Hungary (now Slovakia),Bratislava,male,1905,physics,1,for his work on cathode rays
+9,Joseph John,Thomson,1856-12-18,1940-08-30,United Kingdom,Cheetham Hill,male,1906,physics,1,in recognition of the great merits of his theoretical and experimental investigations on the conduction of electricity by gases
+10,Albert Abraham,Michelson,1852-12-19,1931-05-09,Prussia (now Poland),Strelno,male,1907,physics,1,for his optical precision instruments and the spectroscopic and metrological investigations carried out with their aid
+11,Gabriel,Lippmann,1845-08-16,1921-07-13,Luxembourg,Bonnevoie,male,1908,physics,1,for his method of reproducing colours photographically based on the phenomenon of interference
+12,Guglielmo,Marconi,1874-04-25,1937-07-20,Italy,Bologna,male,1909,physics,2,in recognition of their contributions to the development of wireless telegraphy
+13,Karl Ferdinand,Braun,1850-06-06,1918-04-20,Germany,Fulda,male,1909,physics,2,in recognition of their contributions to the development of wireless telegraphy
+14,Johannes Diderik,van der Waals,1837-11-23,1923-03-08,Netherlands,Leiden,male,1910,physics,1,for his work on the equation of state for gases and liquids
+15,Wilhelm,Wien,1864-01-13,1928-08-30,Prussia (now Russia),Gaffken,male,1911,physics,1,for his discoveries regarding the laws governing the radiation of heat
+16,Niels,Bohr,1885-10-07,1962-11-18,Denmark,Copenhagen,male,1922,physics,1,for his services in the investigation of the structure of atoms and of the radiation emanating from them
+17,Albert,Einstein,1879-03-14,1955-04-18,Germany,Ulm,male,1921,physics,1,"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect"
+18,Richard Phillips,Feynman,1918-05-11,1988-02-15,United States,New York City,male,1965,physics,3,for their fundamental work in quantum electrodynamics
+19,Marie,Curie,1867-11-07,1934-07-04,Russian Empire (now Poland),Warsaw,female,1911,chemistry,1,in recognition of her services to the advancement of chemistry by the discovery of the elements radium and polonium
+20,Irène,Joliot-Curie,1897-09-12,1956-03-17,France,Paris,female,1935,chemistry,2,in recognition of their synthesis of new radioactive elements
+21,Frédéric,Joliot,1900-03-19,1958-08-14,France,Paris,male,1935,chemistry,2,in recognition of their synthesis of new radioactive elements
+22,Dorothy Crowfoot,Hodgkin,1910-05-12,1994-07-29,Egypt,Cairo,female,1964,chemistry,1,for her determinations by X-ray techniques of the structures of important biochemical substances
+23,Ada E.,Yonath,1939-06-22,0000-00-00,Israel,Jerusalem,female,2009,chemistry,3,for studies of the structure and function of the ribosome
+24,Frances H.,Arnold,1956-07-25,0000-00-00,United States,Pittsburgh,female,2018,chemistry,2,for the directed evolution of enzymes
+25,Emil Adolf,von Behring,1854-03-15,1917-03-31,Prussia,Hansdorf,male,1901,medicine,1,"for his work on serum therapy, especially its application against diphtheria"
+26,Ronald,Ross,1857-05-13,1932-09-16,India,Almora,male,1902,medicine,1,for his work on malaria
+27,Niels Ryberg,Finsen,1860-12-15,1904-09-24,Faroe Islands (Denmark),Thorshavn,male,1903,medicine,1,for his contribution to the treatment of diseases
+28,Ivan Petrovich,Pavlov,1849-09-26,1936-02-27,Russia,Ryazan,male,1904,medicine,1,in recognition of his work on the physiology of digestion
+29,Robert,Koch,1843-12-11,1910-05-27,Germany,Clausthal,male,1905,medicine,1,for his investigations and discoveries in relation to tuberculosis
+30,Camillo,Golgi,1843-07-07,1926-01-21,Italy,Corteno,male,1906,medicine,2,in recognition of their work on the structure of the nervous system
+31,Santiago Ramón y,Cajal,1852-05-01,1934-10-17,Spain,Petilla de Aragón,male,1906,medicine,2,in recognition of their work on the structure of the nervous system
+32,Christiaan,Eijkman,1858-08-11,1930-11-05,Netherlands,Nijkerk,male,1929,medicine,2,for his discovery of the antineuritic vitamin
+33,Frederick Gowland,Hopkins,1861-06-20,1947-05-16,United Kingdom,Eastbourne,male,1929,medicine,2,for his discovery of the growth-stimulating vitamins
+34,Alexander,Fleming,1881-08-06,1955-03-11,United Kingdom,Darvel,male,1945,medicine,3,for the discovery of penicillin and its curative effect in various infectious diseases
+35,Ernst Boris,Chain,1906-06-19,1979-08-12,Germany,Berlin,male,1945,medicine,3,for the discovery of penicillin
+36,Howard Walter,Florey,1898-09-24,1968-02-21,Australia,Adelaide,male,1945,medicine,3,for the discovery of penicillin
+37,Francis Harry Compton,Crick,1916-06-08,2004-07-28,United Kingdom,Northampton,male,1962,medicine,3,for their discoveries concerning the molecular structure of nucleic acids
+38,James Dewey,Watson,1928-04-06,0000-00-00,United States,Chicago,male,1962,medicine,3,for their discoveries concerning the molecular structure of nucleic acids
+39,Maurice Hugh Frederick,Wilkins,1916-12-15,2004-10-05,United Kingdom,Pongaroa,male,1962,medicine,3,for their discoveries concerning the molecular structure of nucleic acids
+40,,The International Committee of the Red Cross,0000-00-00,0000-00-00,,,org,1917,peace,1,
+41,,The International Committee of the Red Cross,0000-00-00,0000-00-00,,,org,1944,peace,1,
+42,Mother,Teresa,1910-08-26,1997-09-05,Ottoman Empire (now North Macedonia),Skopje,female,1979,peace,1,for her work bringing help to suffering humanity
+43,Nelson,Mandela,1918-07-18,2013-12-05,South Africa,Mvezo,male,1993,peace,2,for their work for the peaceful termination of the apartheid regime
+44,Frederik Willem,de Klerk,1936-03-18,2021-11-11,South Africa,Johannesburg,male,1993,peace,2,for their work for the peaceful termination of the apartheid regime
+45,Malala,Yousafzai,1997-07-12,0000-00-00,Pakistan,Mingora,female,2014,peace,2,for their struggle against the suppression of children and young people
+46,Kailash,Satyarthi,1954-01-11,0000-00-00,India,Vidisha,male,2014,peace,2,for their struggle against the suppression of children and young people
+47,Barack,Obama,1961-08-04,0000-00-00,United States,Honolulu,male,2009,peace,1,for his extraordinary efforts to strengthen international diplomacy
+48,Wole,Soyinka,1934-07-13,0000-00-00,Nigeria,Abeokuta,male,1986,literature,1,"who in a wide and poetic overview, and with poetic overtones, fashions the drama of existence"
+49,Toni,Morrison,1931-02-18,2019-08-05,United States,Lorain,female,1993,literature,1,"who in novels characterized by visionary force and poetic import, gives life to an essential aspect of American reality"
+50,Gabriel García,Márquez,1927-03-06,2014-04-17,Colombia,Aracataca,male,1982,literature,1,"for his novels and short stories, in which the fantastic and the realistic are combined"
+51,Aleksandr Isayevich,Solzhenitsyn,1918-12-11,2008-08-03,Russia,Kislovodsk,male,1970,literature,1,for the ethical force with which he has pursued the indispensable traditions of Russian literature
+52,Jean-Paul,Sartre,1905-06-21,1980-04-15,France,Paris,male,1964,literature,1,"for his work which, rich in ideas and filled with the spirit of freedom and the quest for truth, has exerted a far reaching influence on our age"
+53,Pablo,Neruda,1904-07-12,1973-09-23,Chile,Parral,male,1971,literature,1,for a poetry that with the action of an elemental force brings alive the destiny and dreams of a continent
+54,Jan,Tinbergen,1903-04-12,1994-06-09,Netherlands,The Hague,male,1969,economics,2,for having developed and applied dynamic models for the analysis of economic processes
+55,Ragnar,Frisch,1895-03-03,1973-01-31,Norway,Oslo,male,1969,economics,2,for having developed and applied dynamic models for the analysis of economic processes
+56,Paul Anthony,Samuelson,1915-05-15,2009-12-13,United States,Gary,male,1970,economics,1,for the scientific work through which he has developed static and dynamic economic theory
+57,Milton,Friedman,1912-07-31,2006-11-16,United States,Brooklyn,male,1976,economics,1,"for his achievements in the fields of consumption analysis, monetary history and theory"
+58,Amartya,Sen,1933-11-03,0000-00-00,India,Santiniketan,male,1998,economics,1,for his contributions to welfare economics
+59,Elinor,Ostrom,1933-08-07,2012-06-12,United States,Los Angeles,female,2009,economics,2,"for her analysis of economic governance, especially the commons"
+60,Robert John,Aumann,1930-06-08,0000-00-00,Germany,Frankfurt,male,2005,economics,2,for having enhanced our understanding of conflict and cooperation through game-theory analysis
+61,Joseph E.,Stiglitz,1943-02-09,0000-00-00,United States,Gary,male,2001,economics,3,for their analyses of markets with asymmetric information
+62,Edmund S.,Phelps,1933-07-26,0000-00-00,United States,Evanston,male,2006,economics,1,for his analysis of intertemporal tradeoffs in macroeconomic policy
+63,Linus Carl,Pauling,1901-02-28,1994-08-19,United States,Portland,male,1954,chemistry,1,for his research into the nature of the chemical bond and its application to the elucidation of the structure of complex substances
+64,Linus Carl,Pauling,1901-02-28,1994-08-19,United States,Portland,male,1962,peace,1,
+65,John,Bardeen,1908-05-23,1991-01-30,United States,Madison,male,1956,physics,3,for their researches on semiconductors and their discovery of the transistor effect
+66,John,Bardeen,1908-05-23,1991-01-30,United States,Madison,male,1972,physics,3,"for their jointly developed theory of superconductivity, usually called the BCS-theory"
+67,Frederick,Sanger,1918-08-13,2013-11-19,United Kingdom,Rendcombe,male,1958,chemistry,1,"for his work on the structure of proteins, especially that of insulin"
+68,Frederick,Sanger,1918-08-13,2013-11-19,United Kingdom,Rendcombe,male,1980,chemistry,2,for their contributions concerning the determination of base sequences in nucleic acids
+69,Max,Planck,1858-04-23,1947-10-04,Germany,Kiel,male,1918,physics,1,in recognition of the services he rendered to the advancement of Physics by his discovery of energy quanta
+70,Werner Karl,Heisenberg,1901-12-05,1976-02-01,Germany,Würzburg,male,1932,physics,1,for the creation of quantum mechanics
+71,Erwin,Schrödinger,1887-08-12,1961-01-04,Austria,Vienna,male,1933,physics,2,for the discovery of new productive forms of atomic theory
+72,Paul Adrien Maurice,Dirac,1902-08-08,1984-10-20,United Kingdom,Bristol,male,1933,physics,2,for the discovery of new productive forms of atomic theory
+73,Enrico,Fermi,1901-09-29,1954-11-28,Italy,Rome,male,1938,physics,1,for his demonstrations of the existence of new radioactive elements produced by neutron irradiation
+74,Ernest,Rutherford,1871-08-30,1937-10-19,New Zealand,Brightwater,male,1908,chemistry,1,for his investigations into the disintegration of the elements
+75,James,Chadwick,1891-10-20,1974-07-24,United Kingdom,Bollington,male,1935,physics,1,for the discovery of the neutron
+76,Carl David,Anderson,1905-09-03,1991-01-11,United States,New York City,male,1936,physics,2,for his discovery of the positron
+77,Clinton Joseph,Davisson,1881-10-22,1958-02-01,United States,Bloomington,male,1937,physics,2,for their experimental discovery of the diffraction of electrons by crystals
+78,Hideki,Yukawa,1907-01-23,1981-09-08,Japan,Tokyo,male,1949,physics,1,for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces
+79,Sin-Itiro,Tomonaga,1906-03-31,1979-07-08,Japan,Tokyo,male,1965,physics,3,for their fundamental work in quantum electrodynamics
+80,Julian,Schwinger,1918-02-12,1994-07-16,United States,New York City,male,1965,physics,3,for their fundamental work in quantum electrodynamics
+81,Murray,Gell-Mann,1929-09-15,2019-05-24,United States,New York City,male,1969,physics,1,for his contributions and discoveries concerning the classification of elementary particles
+82,Steven,Weinberg,1933-05-03,2021-07-23,United States,New York City,male,1979,physics,3,for their contributions to the theory of the unified weak and electromagnetic interaction
+83,Abdus,Salam,1926-01-29,1996-11-21,India (now Pakistan),Jhang,male,1979,physics,3,for their contributions to the theory of the unified weak and electromagnetic interaction
+84,Sheldon Lee,Glashow,1932-12-05,0000-00-00,United States,New York City,male,1979,physics,3,for their contributions to the theory of the unified weak and electromagnetic interaction
+85,Carlo,Rubbia,1934-03-31,0000-00-00,Italy,Gorizia,male,1984,physics,2,"for their decisive contributions to the large project, which led to the discovery of the field particles W and Z"
+86,Donna,Strickland,1959-05-27,0000-00-00,Canada,Guelph,female,2018,physics,3,for their groundbreaking inventions in the field of laser physics
+87,Andrea,Ghez,1965-06-16,0000-00-00,United States,New York City,female,2020,physics,4,for the discovery of a supermassive compact object at the centre of our galaxy
+88,Emmanuelle,Charpentier,1968-12-11,0000-00-00,France,Juvisy-sur-Orge,female,2020,chemistry,2,for the development of a method for genome editing
+89,Jennifer A.,Doudna,1964-02-19,0000-00-00,United States,Washington D.C.,female,2020,chemistry,2,for the development of a method for genome editing
+90,Tu,Youyou,1930-12-30,0000-00-00,China,Ningbo,female,2015,medicine,2,for her discoveries concerning a novel therapy against Malaria
+91,Malak,Yousef,1982-01-01,0000-00-00,Syria,Damascus,male,2023,peace,1,
+92,Narges,Mohammadi,1972-04-21,0000-00-00,Iran,Zanjan,female,2023,peace,1,for her fight against the oppression of women in Iran
+93,Han,Kang,1970-11-27,0000-00-00,South Korea,Gwangju,female,2024,literature,1,for her intense poetic prose that confronts historical traumas and exposes the fragility of human life
+94,John,Hopfield,1933-07-15,0000-00-00,United States,Chicago,male,2024,physics,2,for foundational discoveries and inventions that enable machine learning with artificial neural networks
+95,Geoffrey,Hinton,1947-12-06,0000-00-00,United Kingdom,London,male,2024,physics,2,for foundational discoveries and inventions that enable machine learning with artificial neural networks
+96,David,Baker,1962-10-06,0000-00-00,United States,Seattle,male,2024,chemistry,2,for computational protein design
+97,Demis,Hassabis,1976-07-27,0000-00-00,United Kingdom,London,male,2024,chemistry,4,for protein structure prediction
+98,John M.,Jumper,1985-01-01,0000-00-00,United States,Little Rock,male,2024,chemistry,4,for protein structure prediction
+99,Claudia,Goldin,1946-05-17,0000-00-00,United States,New York City,female,2023,economics,1,for having advanced our understanding of women's labour market outcomes
+100,Ben S.,Bernanke,1953-12-13,0000-00-00,United States,Augusta,male,2022,economics,3,for research on banks and financial crises
+101,Peter,Doherty,1940-10-15,0000-00-00,Australia,Brisbane,male,1996,medicine,2,for their discoveries concerning the specificity of the cell mediated immune defence
+102,Barry James,Marshall,1951-09-30,0000-00-00,Australia,Kalgoorlie,male,2005,medicine,2,for their discovery of the bacterium Helicobacter pylori
+103,Roger Yonchien,Tsien,1952-02-01,2016-08-24,United States,New York City,male,2008,chemistry,3,for the discovery and development of the green fluorescent protein
+104,Kary Banks,Mullis,1944-12-28,2019-08-07,United States,Lenoir,male,1993,chemistry,2,for contributions to the developments of methods within DNA-based chemistry
+105,Yuan T.,Lee,1936-11-29,0000-00-00,Taiwan,Hsinchu,male,1986,chemistry,3,for their contributions concerning the dynamics of chemical elementary processes
+106,Youyou,Tu,1930-12-30,0000-00-00,China,Ningbo,female,2015,medicine,2,for her discoveries concerning a novel therapy against Malaria
